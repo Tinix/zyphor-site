@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Zyphor">
+  <defs>
+    <linearGradient id="frame" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="60" y2="60">
+      <stop stop-color="#06b6b3"/>
+      <stop offset="1" stop-color="#0255b3"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="#fff" stroke="url(#frame)" stroke-width="6"/>
+  <g fill="#0a1930" fill-rule="evenodd" transform="translate(-13.5 -47.3) scale(.19)">
+    <path d="M134.9 333H238.2V356.7L170 444.9H240.6V470.3H131.2V449L201.6 358.4H134.9Z"/>
+    <path d="M243.1 367.3H274.1L296.4 441L317.4 367.3H347.4L309.6 475.5C301.5 498.5 291 508.8 269.5 508.8C264 508.8 258.5 508.3 254.4 507.4V485.2C257.5 485.7 260.5 486 263.5 486C272 486 276.5 483 279 476.5L281.2 470.5Z"/>
+  </g>
+</svg>
