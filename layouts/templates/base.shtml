@@ -56,7 +56,7 @@
       <div class="wrap">
         <a href="https://github.com/tinix/zyphor">github.com/tinix/zyphor</a>
         <span :text="$i18n.get('copyright')"></span>
-        <span>zyphor-lang.org is powered by <a href="https://ziglang.org">Zig</a> and <a href="https://zine-ssg.io">Zine</a></span>
+        <span>zyphor-lang.org is powered by <a href="https://ziglang.org"><img class="zig-mark" src="$site.asset('zig-mark.svg').link()" alt="" width="14" height="14"></a> and <a href="https://zine-ssg.io">Zine</a></span>
       </div>
     </footer>
     <script>

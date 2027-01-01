@@ -550,3 +550,11 @@ pre .error {
     scroll-behavior: auto;
   }
 }
+
+.zig-mark {
+  display: inline-block;
+  width: 26px;
+  height: 17px;
+  margin-right: 2px;
+  vertical-align: -4px;
+}
