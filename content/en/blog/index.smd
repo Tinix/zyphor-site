@@ -1,0 +1,12 @@
+---
+.title = "Blog",
+.description = "News and notes about the Zyphor language.",
+.date = .date("2026-12-31T00:00:00"),
+.authors = ["Daniel Tinivella"],
+.layout = "blog.shtml",
+.alternatives = [.{
+    .name = "rss",
+    .layout = "blog.xml",
+    .output = "index.xml",
+}],
+---

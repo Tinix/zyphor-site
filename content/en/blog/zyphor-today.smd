@@ -1,0 +1,31 @@
+---
+.title = "What Zyphor can do today",
+.description = "A look at the current interpreter: values, functions and the console.",
+.date = .date("2026-12-31T00:00:00"),
+.authors = ["Daniel Tinivella"],
+.layout = "post.shtml",
+.draft = true,
+---
+
+Zyphor is an experimental language written in [Zig](https://ziglang.org). It has a lexer, a parser and an evaluator, along with a console to try things out.
+
+# Values and functions
+
+Integers, floats, booleans and strings are in place. Functions are values too, and they remember the scope where they were created.
+
+```
+let square = fn(n) { n * n }
+square(12)
+```
+
+Almost everything is an expression, so a function returns the value of its last line.
+
+# Errors that point somewhere
+
+Every error includes the line and the column where it happened. In the console, an error does not end the session.
+
+# What is still open
+
+The current syntax uses braces, but the goal is an Elixir-flavoured one. There are no collections or modules yet, and the design can still change.
+
+The code is on [GitHub](https://github.com/tinix/zyphor).
