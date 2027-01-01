@@ -4,7 +4,7 @@
 .date = .date("2026-12-31T00:00:00"),
 .authors = ["Daniel Tinivella"],
 .layout = "post.shtml",
-.draft = true,
+.draft = false,
 ---
 
 Zyphor is an experimental language written in [Zig](https://ziglang.org). It has a lexer, a parser and an evaluator, along with a console to try things out.

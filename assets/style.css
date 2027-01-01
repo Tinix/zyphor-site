@@ -553,8 +553,9 @@ pre .error {
 
 .zig-mark {
   display: inline-block;
-  width: 26px;
+  width: 35px;
   height: 17px;
-  margin-right: 2px;
+  margin-right: -4px;
+  margin-left: -4px;
   vertical-align: -4px;
 }
