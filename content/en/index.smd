@@ -1,0 +1,7 @@
+---
+.title = "A small, readable language",
+.description = "A general-purpose language written in Zig, from a microcontroller to a server.",
+.date = .date("2026-12-31T00:00:00"),
+.authors = ["Daniel Tinivella"],
+.layout = "home.shtml",
+---
