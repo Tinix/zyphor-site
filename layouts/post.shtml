@@ -1,0 +1,18 @@
+<extend template="base.shtml">
+<head id="head">
+  <meta name="author" content="$page.authors.at(0)">
+</head>
+<body id="body">
+  <main class="wrap page">
+    <article class="stack">
+      <h1 :text="$page.title"></h1>
+      <div class="meta">
+        <time datetime="$page.date.format('2006-01-02')" :text="$page.date.format('2006-01-02')"></time>
+        <span :text="$page.authors.at(0)"></span>
+        <span class="badge" :if="$page.draft" :text="$i18n.get('draft')"></span>
+      </div>
+      <div class="prose" :html="$page.content()"></div>
+    </article>
+    <p><a href="$site.page('blog').link()" :text="$i18n.get('back_to_blog')"></a></p>
+  </main>
+</body>

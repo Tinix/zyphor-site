@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="$site.localeCode()">
+  <head id="head">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title :text="$page.title.suffix(' | ', $site.title)"></title>
+    <meta name="description" content="$page.description">
+    <link rel="canonical" href="$site.host_url.addPath($page.link())">
+    <ctx :loop="$page.locales()">
+      <link rel="alternate" hreflang="$loop.it.site().localeCode()" href="$site.host_url.addPath($loop.it.link())">
+    </ctx>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zyphor">
+    <meta property="og:title" content="$page.title.suffix(' | ', $site.title)">
+    <meta property="og:description" content="$page.description">
+    <meta property="og:url" content="$site.host_url.addPath($page.link())">
+    <meta property="og:image" content="https://zyphor-lang.org/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="$site.asset('favicon.svg').link()">
+    <link rel="apple-touch-icon" href="$site.asset('apple-touch-icon.png').link()">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&family=Montserrat:wght@500;700;800&display=swap">
+    <link rel="stylesheet" href="$site.asset('style.css').link()">
+    <script src="$site.asset('theme.js').link()"></script>
+    <super>
+  </head>
+  <body id="body">
+    <header class="wrap nav">
+      <a class="logo" href="$site.link()" aria-label="Zyphor">
+        <img class="on-light" src="$site.asset('logo-light.svg').link()" alt="" width="172" height="78">
+        <img class="on-dark" src="$site.asset('logo-dark.svg').link()" alt="" width="172" height="78">
+      </a>
+      <nav class="links" aria-label="$i18n.get('nav_label')">
+        <a href="$site.link().suffix('#examples')" :text="$i18n.get('nav_examples')"></a>
+        <a href="$site.link().suffix('#console')" :text="$i18n.get('nav_console')"></a>
+        <a href="$site.link().suffix('#why')" :text="$i18n.get('nav_why')"></a>
+        <a href="$site.link().suffix('#roadmap')" :text="$i18n.get('nav_roadmap')"></a>
+        <a href="$site.page('blog').link()" :text="$i18n.get('nav_blog')"></a>
+        <a href="https://github.com/tinix/zyphor">GitHub</a>
+        <div class="languages" role="group" aria-label="$i18n.get('language_label')">
+          <ctx :loop="$page.locales()">
+            <a href="$loop.it.link()" hreflang="$loop.it.site().localeCode()" lang="$loop.it.site().localeCode()" title="$loop.it.site().localeName()" :text="$loop.it.site().localeCode()"></a>
+          </ctx>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="$i18n.get('theme_label')">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path></svg>
+        </button>
+      </nav>
+    </header>
+    <super>
+    <footer class="footer">
+      <div class="wrap">
+        <a href="https://github.com/tinix/zyphor">github.com/tinix/zyphor</a>
+        <span :text="$i18n.get('copyright')"></span>
+        <span>zyphor-lang.org is powered by <a href="https://ziglang.org">Zig</a> and <a href="https://zine-ssg.io">Zine</a></span>
+      </div>
+    </footer>
+    <script>
+      var sc_project = 13381485;
+      var sc_invisible = 1;
+      var sc_security = "e435eaf7";
+    </script>
+    <script src="https://www.statcounter.com/counter/counter.js" async></script>
+  </body>
+</html>
